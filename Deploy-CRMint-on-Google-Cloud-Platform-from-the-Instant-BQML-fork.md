@@ -21,4 +21,4 @@ crmint cloud setup
 crmint cloud deploy
 ```
 
-**Congratulations, you have deployed CRMint from the dev branch!**
+**Congratulations, you have deployed CRMint from the Instant BQML fork!**
