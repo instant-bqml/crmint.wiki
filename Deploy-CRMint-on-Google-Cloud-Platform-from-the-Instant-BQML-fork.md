@@ -11,8 +11,6 @@ You are now ready to copy-paste these commands into the Cloud Shell Terminal:
 ```sh
 # Double check if a Cloud Project is selected.
 [ "$GOOGLE_CLOUD_PROJECT" == "" ] && echo -n 'Input a Cloud Project ID: ' && read project_id && gcloud config set project "$project_id"
-# Downgrade app-engine-python.
-sudo apt-get install google-cloud-sdk-app-engine-python=359.0.0-0
 # Install the command-line.
 bash <(curl -Ls https://raw.githubusercontent.com/instant-bqml/crmint/instant-bqml/scripts/install.sh) instant-bqml
 # Create a stage definition for your environment.
