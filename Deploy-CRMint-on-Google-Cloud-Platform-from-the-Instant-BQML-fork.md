@@ -11,14 +11,8 @@ You are now ready to copy-paste these commands into the Cloud Shell Terminal:
 ```sh
 # Double check if a Cloud Project is selected.
 [ "$GOOGLE_CLOUD_PROJECT" == "" ] && echo -n 'Input a Cloud Project ID: ' && read project_id && gcloud config set project "$project_id"
-# Install the command-line.
-bash <(curl -Ls https://raw.githubusercontent.com/instant-bqml/crmint/instant-bqml/scripts/install.sh) instant-bqml
-# Create a stage definition for your environment.
-crmint stages create
-# Re-run the setup in case new elements are needed.
-crmint cloud setup
-# Deploy the updated App Engine services.
-crmint cloud deploy
+# Grab the repository, install the command line, and deploy.
+bash <(curl -Ls https://raw.githubusercontent.com/instant-bqml/crmint/instant-bqml/scripts/install.sh)
 ```
 
 **Congratulations, you have deployed CRMint from the Instant BQML fork!**
