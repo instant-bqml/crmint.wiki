@@ -13,6 +13,8 @@ You are now ready to copy-paste these commands into the Cloud Shell Terminal:
 [ "$GOOGLE_CLOUD_PROJECT" == "" ] && echo -n 'Input a Cloud Project ID: ' && read project_id && gcloud config set project "$project_id"
 # Grab the repository, install the command line, and deploy.
 bash <(curl -Ls https://raw.githubusercontent.com/instant-bqml/crmint/master/scripts/install.sh)
+# Generate & import an Instant BQML pipeline.
+crmint instant bqml
 ```
 
 **Congratulations, you have deployed CRMint from the Instant BQML fork!**
