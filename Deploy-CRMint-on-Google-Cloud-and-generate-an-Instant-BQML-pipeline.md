@@ -14,7 +14,7 @@ You are now ready to copy-paste these commands into the Cloud Shell Terminal:
 # Grab the repository, install the command line, and deploy.
 bash <(curl -Ls https://raw.githubusercontent.com/instant-bqml/crmint/master/scripts/install.sh)
 # Generate & import an Instant BQML pipeline.
-crmint instant bqml
+Fill out the [Instant BQML form](https://instant-bqml.appspot.com/) and upload your custom pipelines.
 ```
 
 **Congratulations, you have deployed CRMint from the Instant BQML fork!**
